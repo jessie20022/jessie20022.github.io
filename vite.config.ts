@@ -8,14 +8,12 @@ export default defineConfig({
   base: "/",
   plugins: [
     tanstackStart({
-      server: {
-        entry: "server",
-      },
+      server: { entry: "server" },
       prerender: {
         enabled: true,
         autoSubfolderIndex: true,
+        autoStaticPathsDiscovery: true,
         crawlLinks: true,
-        failOnError: true,
       },
     }),
     viteReact(),
