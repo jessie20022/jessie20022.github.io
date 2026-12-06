@@ -34,12 +34,12 @@ jobs:
         run: npm run build
 
       - name: Add .nojekyll file
-        run: touch .output/public/.nojekyll
+        run: touch dist/client/.nojekyll
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .output/public
+          path: dist/client
 
   deploy:
     environment:
