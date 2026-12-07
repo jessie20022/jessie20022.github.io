@@ -58,8 +58,8 @@ const HOBBIES = [
         name: "Snowboarding",
         points: [
           "Ride Saturday - 2023",
-          "Lexa Re:Flex Snowboard Binding - 2025",
-          "Ivy SJ BOA Snowboard Boots - 2024",
+          "Burton Lexa Re:Flex Snowboard Binding - 2025",
+          "Salomon Ivy SJ BOA Snowboard Boots - 2024",
           "Smith Altus MIPS Helmet L, Matte Chalk Rose",
         ],
       },
@@ -96,7 +96,12 @@ const EXPERIENCE: Record<"Work" | "Research" | "Projects", Item[]> = {
       role: "Software Engineer Consultant",
       location: "Arlington, Virginia",
       when: "Jun 2024 — Present",
-      points: [],
+      points: [
+        "Developed Salesforce CRM portals to automate grant application reviews, supporting the allocation of $78M+ in funding.",
+        "Led the re-architecture of a critical reporting portal as engineering SME, redesigning query logic, triggers, and notification workflows to reduce compute resource usage by 75% across five workflow areas.",
+        "Architected Salesforce object relationships and led end-to-end development and launch of the Award Funds portal in 3 months, supporting workflows for internal reviewers and external awardees.",
+        "Maintained and enhanced an internal staffing platform matching new hires and interns to projects based on skills and qualifications, streamlining resource allocation and project staffing.",
+      ],
     },
     {
       name: "Chewy",
@@ -104,9 +109,9 @@ const EXPERIENCE: Record<"Work" | "Research" | "Projects", Item[]> = {
       location: "Boston, Massachusetts",
       when: "Jun — Aug 2023",
       points: [
-        "Conducted chaos testing for the home page header and footer, injecting API errors using Java to test system resilience.",
-        "Developed API fault error objects and configurable fault injections to simulate request failures.",
-        "Replicated API errors with Postman and ran comprehensive chaos tests in Jenkins.",
+        "Architected a Java-based chaos-testing framework with a configurable fault class hierarchy, defining fault codes and failure probabilities to simulate API failures beyond latency and HTTP status-code errors.",
+        "Developed percentage-based API fault injection and replicated request failures using Postman; designed boundary and integration tests and automated Jenkins-driven chaos testing to validate system resilience in production navigation components serving 20M+ users.",
+        "Identified and resolved 3 homepage rendering and responsiveness issues across high-traffic header and footer navigation paths, improving frontend reliability and user experience.",
       ],
     },
     {
@@ -115,9 +120,9 @@ const EXPERIENCE: Record<"Work" | "Research" | "Projects", Item[]> = {
       location: "Washington, DC · Remote",
       when: "Sep 2022 — Dec 2023",
       points: [
-        "Developed and managed a healthcare data pipeline combining diverse sources to analyze COVID trends across all 50 states.",
-        "Improved pipeline observability, reduced dataset anomalies, and modeled employee trends.",
-        "Researched large language models to improve future analysis strategies and modeling accuracy.",
+        "Engineered Python ETL pipelines integrating 1M+ multi-source healthcare records to analyze COVID-19 and healthcare workforce trends across all 50 U.S. states, with automated data validation and integrity checks.",
+        "Improved pipeline observability and data quality by implementing Local Outlier Factor (LOF) anomaly detection, reducing dataset anomalies by 20%; developed scikit-learn predictive models using Linear Regression to forecast COVID-19 and workforce trends.",
+        "Researched emerging large language models (LLMs) and their applications to healthcare analytics, evaluating opportunities to enhance future analytical workflows and improve predictive modeling accuracy.",
       ],
     },
     {
@@ -155,6 +160,7 @@ const EXPERIENCE: Record<"Work" | "Research" | "Projects", Item[]> = {
   Research: [
     {
       name: "BALTO",
+      link: "https://balto.umd.edu/",
       role: "Research Assistant · University of Maryland",
       when: "Jan 2023 — May 2024",
       points: [
@@ -164,13 +170,15 @@ const EXPERIENCE: Record<"Work" | "Research" | "Projects", Item[]> = {
       ],
     },
     {
-      name: "VisCorpus",
+      name: "VisAnatomy: An SVG Chart Corpus with Fine-Grained Semantic Labels",
+      link: "https://www.computer.org/csdl/journal/tg/2026/01/11262790/2bNrS6wcrIc",
       role: "Research Assistant · University of Maryland",
       when: "Sep 2023 — May 2024",
       points: [
         "Tested SVG analysis tools to improve accuracy in recognizing and distinguishing data groups.",
         "Added axis and legend pop-ups, bar-chart axis identification, and support for previously unseen chart marks.",
         "Built an interface for SVG elements, chart details, extracted elements, and processing selections.",
+        "https://arxiv.org/abs/2410.12268",
       ],
     },
   ],
@@ -197,14 +205,14 @@ const EXPERIENCE: Record<"Work" | "Research" | "Projects", Item[]> = {
         "A social app for sharing photos of squirrels found on the University of Maryland campus.",
       ],
     },
-    {
-      name: "PyTracker",
-      tech: "React · MySQL",
-      link: "https://jessie20022.github.io/PyTracker/",
-      points: [
-        "An early-stage project for tracking sleep hours, reaction times, and related statistics.",
-      ],
-    },
+    // {
+    //   name: "PyTracker",
+    //   tech: "React · MySQL",
+    //   link: "https://jessie20022.github.io/PyTracker/",
+    //   points: [
+    //     "An early-stage project for tracking sleep hours, reaction times, and related statistics.",
+    //   ],
+    // },
   ],
 };
 // Spotify owns the titles and cover art inside each embed; only playlist IDs live here.
