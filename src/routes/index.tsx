@@ -38,7 +38,7 @@ const HOBBIES = [
     items: [
       {
         name: "Piano",
-        points: [],
+        points: ["Nikolaus W. Schimmel Edition 7 ft", "Kawai Baby Grand"],
       },
       {
         name: "Violin",
@@ -52,15 +52,16 @@ const HOBBIES = [
     items: [
       {
         name: "Tennis",
-        points: ["Head Speed MP 2017", "Solinco Hyper-G: Gauge = 16, Tension = 51"],
-      },
-      {
-        name: "Pickleball",
-        points: [],
+        points: ["Head Speed MP 2017", "Solinco Hyper-G: Gauge - 16, Tension - 51"],
       },
       {
         name: "Snowboarding",
-        points: [],
+        points: [
+          "Ride Saturday - 2023",
+          "Lexa Re:Flex Snowboard Binding - 2025",
+          "Ivy SJ BOA Snowboard Boots - 2024",
+          "Smith Altus MIPS Helmet L, Matte Chalk Rose",
+        ],
       },
     ],
   },
@@ -69,8 +70,12 @@ const HOBBIES = [
     icon: Gamepad2,
     items: [
       {
-        name: "Gaming",
-        points: [],
+        name: "Online",
+        points: ["moneytype: 182wpm 15s", "Minesweeper.com: 120s expert"],
+      },
+      {
+        name: "PC",
+        points: ["Valorant", "Fortnite"],
       },
     ],
   },
