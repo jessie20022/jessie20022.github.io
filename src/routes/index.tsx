@@ -159,17 +159,6 @@ const EXPERIENCE: Record<"Work" | "Research" | "Projects", Item[]> = {
   ],
   Research: [
     {
-      name: "BALTO",
-      link: "https://balto.umd.edu/",
-      role: "Research Assistant · University of Maryland",
-      when: "Jan 2023 — May 2024",
-      points: [
-        "Implemented an incentive payment system using Pandas and SQL to calculate user rewards from MariaDB trip data.",
-        "Built React and D3.js visualizations of average wait, ride, and transfer times calculated with TrackIntel.",
-        "Redesigned the rider interface and added personal travel statistics.",
-      ],
-    },
-    {
       name: "VisAnatomy: An SVG Chart Corpus with Fine-Grained Semantic Labels",
       link: "https://www.computer.org/csdl/journal/tg/2026/01/11262790/2bNrS6wcrIc",
       role: "Research Assistant · University of Maryland",
@@ -179,6 +168,17 @@ const EXPERIENCE: Record<"Work" | "Research" | "Projects", Item[]> = {
         "Added axis and legend pop-ups, bar-chart axis identification, and support for previously unseen chart marks.",
         "Built an interface for SVG elements, chart details, extracted elements, and processing selections.",
         "https://arxiv.org/abs/2410.12268",
+      ],
+    },
+    {
+      name: "BALTO",
+      link: "https://balto.umd.edu/",
+      role: "Research Assistant · University of Maryland",
+      when: "Jan 2023 — May 2024",
+      points: [
+        "Implemented an incentive payment system using Pandas and SQL to calculate user rewards from MariaDB trip data.",
+        "Built React and D3.js visualizations of average wait, ride, and transfer times calculated with TrackIntel.",
+        "Redesigned the rider interface and added personal travel statistics.",
       ],
     },
   ],
