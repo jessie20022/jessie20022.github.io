@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite dev",
-    "build": "vite build",
+    "build": "vite build && cp public/resume.pdf dist/client/resume.pdf",
     "build:dev": "vite build --mode development",
     "preview": "vite preview",
     "lint": "eslint .",
