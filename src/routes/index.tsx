@@ -184,6 +184,13 @@ const EXPERIENCE: Record<"Work" | "Research" | "Projects", Item[]> = {
   ],
   Projects: [
     {
+      name: "PianoType",
+      tech: "Next.js · FastAPI · PostgreSQL · TypeScript · Pydantic",
+      points: [
+        "A keystroke analytics platform  with typed REST contracts to measure typing performance and identify bigram keystroke transition patterns inspired by piano technique.",
+      ],
+    },
+    {
       name: "Evexia",
       tech: "HTML · CSS · JavaScript",
       link: "https://github.com/jessie20022/Evexia",
