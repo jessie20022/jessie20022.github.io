@@ -60,7 +60,7 @@ const HOBBIES = [
           "Ride Saturday - 2023",
           "Burton Lexa Re:Flex Snowboard Binding - 2025",
           "Salomon Ivy SJ BOA Snowboard Boots - 2024",
-          "Smith Altus MIPS Helmet L, Matte Chalk Rose",
+          "Smith Altus MIPS Helmet L, Matte Chalk Rose - 2023?",
         ],
       },
     ],
